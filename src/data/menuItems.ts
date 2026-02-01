@@ -11,6 +11,11 @@ export const menuItems: IMenuItem[] = [
 
   },
   {
+    text: "Register",
+    url: "/register"
+
+  },
+  {
             text: "YouTube",
             url: "https://www.youtube.com/@disciplemakerschurch_mk"
         },
